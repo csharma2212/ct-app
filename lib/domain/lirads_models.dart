@@ -1,5 +1,5 @@
-/// Pure Dart models for ACR LI-RADS CT/MRI v2018 evaluation.
-/// Zero Flutter imports so domain logic runs on any Dart VM.
+// Pure Dart models for ACR LI-RADS CT/MRI v2018 evaluation.
+// Zero Flutter imports so domain logic runs on any Dart VM.
 
 enum LiradsCategory {
   notApplicable('Not Applicable'),

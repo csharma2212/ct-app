@@ -1,5 +1,5 @@
-/// Pure Dart OCR text parser for extracting prior lesion segment, size (in mm),
-/// and prior exam date from messy radiology report text.
+// Pure Dart OCR text parser for extracting prior lesion segment, size (in mm),
+// and prior exam date from messy radiology report text.
 
 class OcrParseResult {
   const OcrParseResult({
