@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Synthetic messy OCR snippets from prior CT/MRI reports to harden unit conversion (cm vs mm), Couinaud segment parsing, and date extraction.",
+  "samples": [
+    {
+      "id": "OCR-01",
+      "rawText": "prev. lesion seg Vl 1.4 cm dated 12/01/2026",
+      "expected": {
+        "segment": "VI",
+        "sizeMm": 14.0,
+        "unitNormalizedFrom": "cm",
+        "priorDateIso": "2026-01-12"
+      }
+    },
+    {
+      "id": "OCR-02",
+      "rawText": "Seg VIII arterial enhancing focus l4 mm, no washout",
+      "expected": {
+        "segment": "VIII",
+        "sizeMm": 14.0,
+        "unitNormalizedFrom": "mm",
+        "priorDateIso": null
+      }
+    },
+    {
+      "id": "OCR-03",
+      "rawText": "approx 2.2cm hypodense nodule in segment IVa",
+      "expected": {
+        "segment": "IVa",
+        "sizeMm": 22.0,
+        "unitNormalizedFrom": "cm",
+        "priorDateIso": null
+      }
+    },
+    {
+      "id": "OCR-04",
+      "rawText": "Prior CT (2025-11-04): S6 lesion 18.5 mm, stable.",
+      "expected": {
+        "segment": "VI",
+        "sizeMm": 18.5,
+        "unitNormalizedFrom": "mm",
+        "priorDateIso": "2025-11-04"
+      }
+    },
+    {
+      "id": "OCR-05",
+      "rawText": "seg 4b mass 3.1 c m with portal venous washout",
+      "expected": {
+        "segment": "IVb",
+        "sizeMm": 31.0,
+        "unitNormalizedFrom": "cm",
+        "priorDateIso": null
+      }
+    },
+    {
+      "id": "OCR-06",
+      "rawText": "Tiny 8 mm cyst in Seg ll, prior 08/2025",
+      "expected": {
+        "segment": "II",
+        "sizeMm": 8.0,
+        "unitNormalizedFrom": "mm",
+        "priorDateIso": "2025-08-01"
+      }
+    },
+    {
+      "id": "OCR-07",
+      "rawText": "Segment V/VI junction lesion measuring 1.95 cm",
+      "expected": {
+        "segment": "V",
+        "sizeMm": 19.5,
+        "unitNormalizedFrom": "cm",
+        "priorDateIso": null
+      }
+    },
+    {
+      "id": "OCR-08",
+      "rawText": "No prior size recorded; Seg VII hypervascularity 1O mm",
+      "expected": {
+        "segment": "VII",
+        "sizeMm": 10.0,
+        "unitNormalizedFrom": "mm",
+        "priorDateIso": null
+      }
+    },
+    {
+      "id": "OCR-09",
+      "rawText": "Seg I caudate lobe 2.0 CM, dated 03-02-2026",
+      "expected": {
+        "segment": "I",
+        "sizeMm": 20.0,
+        "unitNormalizedFrom": "cm",
+        "priorDateIso": "2026-02-03"
+      }
+    },
+    {
+      "id": "OCR-10",
+      "rawText": "ill-defined Seg III obs ~9.9mm; compare w/ 6 months ago",
+      "expected": {
+        "segment": "III",
+        "sizeMm": 9.9,
+        "unitNormalizedFrom": "mm",
+        "priorDateIso": null
+      }
+    }
+  ]
+}
